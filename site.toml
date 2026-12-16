@@ -9,3 +9,63 @@ logo = "assets/logo.svg"
 shloka = "ईश्वरः सर्वभूतानां हृद्देशेऽर्जुन तिष्ठति ।\nभ्रामयन्सर्वभूतानि यन्त्रारूढानि मायया ॥"
 shloka_meaning = "The Lord dwells in the heart of all beings, turning them by his māyā as if they were mounted on a machine."
 shloka_source = "Bhagavad Gītā 18.61"
+
+# the home page (scripts/build-site.py): the pitch, three ideas
+lead = "Quick settings, as one bento of glass."
+more = "Wi-Fi with its live speed, Bluetooth with each earbud, volume and brightness as liquid, Jyoti, notifications and power mode: one key opens it, and every part has its own key inside."
+why_text = "One panel for everything you'd otherwise hunt for in five menus."
+
+[[ideas]]
+title = "Everything at a glance"
+text = "Network, Bluetooth, battery, volume, brightness and modes in one panel, each sized for what it does."
+icon = "eye"
+
+[[ideas]]
+title = "Live, not a snapshot"
+text = "The speed chart moves, earbuds show each battery, the liquid sloshes when the level changes."
+icon = "live"
+
+[[ideas]]
+title = "Keys all the way"
+text = "`h` `j` `k` `l` move, `Enter` toggles, `Space` is the leader. The mouse works too, but you never need it."
+icon = "keys"
+
+# the tour on the home page (made by ~/dotfiles/tour: make.sh kendra /home/yash/personal/kendra); times in seconds
+[tour]
+len = 36
+label = "A 36 second tour of kendra: quick settings, one key, the network, live, jyoti keeps it awake, earbuds, side by side, volume, as liquid"
+
+[[tour.chapters]]
+t = 0
+name = "kendra"
+keys = []
+
+[[tour.chapters]]
+t = 7.2
+name = "Quick settings, one key"
+keys = ["Super", "Q"]
+
+[[tour.chapters]]
+t = 11.4
+name = "The network, live"
+keys = []
+
+[[tour.chapters]]
+t = 14.6
+name = "Jyoti keeps it awake"
+keys = ["j", "↵"]
+
+[[tour.chapters]]
+t = 18.4
+name = "Earbuds, side by side"
+keys = ["l"]
+
+[[tour.chapters]]
+t = 23.0
+name = "Volume, as liquid"
+keys = ["h", "l"]
+
+[[tour.chapters]]
+t = 31.6
+name = "Install"
+keys = []
